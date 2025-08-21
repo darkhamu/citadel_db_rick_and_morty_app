@@ -1,0 +1,19 @@
+{
+    "@@locale": "en",
+    "characters": "Characters",
+    "favorite": "My Multiverse",
+    "no_characters": "Uh-oh, nothing here. Maybe they jumped to another dimension?",
+    "retry": "Try again, Morty!",
+    "timeout_error": "The portal closed too soon. Check your internet and try again!",
+    "not_found_error": "No more characters found. Probably hiding in another universe.",
+    "server_error": "Galactic server error ({code}). Better call Rick!",
+    "cancel_error": "Request vanished into a portal.",
+    "no_internet_error": "No connection to the multiverse. Check your internet.",
+    "unknown_error": "Something went wrong... Looks like Rick messed with it again.",
+    "sort_by_name": "Sort by Name — Morty’s way",
+    "sort_by_status": "Sort by Status — portal style",
+    "sort_by_species": "Sort by Species — interdimensional",
+    "sort_by_gender": "Sort by Gender — Rick approves",
+    "ascending": "Ascending — up, up, and away!",
+    "descending": "Descending — down the portal"
+}
